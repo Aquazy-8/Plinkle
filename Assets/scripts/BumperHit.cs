@@ -13,4 +13,9 @@ public class BumperHit : MonoBehaviour
         }
 
     }
+    private void schizophrenia()
+    {
+        Debug.Log("meow");
+    }
+
 }
